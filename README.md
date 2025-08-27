@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Jiyoon !  
 
-🎓 MSc Data Analytics at Queen Mary University of London (Highest Distinction)
-📊 Applied Mathematics Specialist with 8+ years of teaching experience  
+🎓 MSc Data Analytics at Queen Mary University of London (Highest Distinction) /
+📊 Applied Mathematics Specialist with 8+ years of teaching experience  /
 💡 Transitioning into Data Science with a strong foundation in statistics, logical reasoning, and problem-solving  
 
 ---
