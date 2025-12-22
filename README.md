@@ -22,4 +22,4 @@
 - **BSc Mathematics**, Kyungpook National University, South Korea
 
 ## Certifications
-- Udacity: Data Analyst, Programming for Data Science with R and Python, Nanodegrees
+- Udacity: Data Scientist, Data Analyst, Programming for Data Science with R and Python, Nanodegrees
