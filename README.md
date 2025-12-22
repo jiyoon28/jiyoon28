@@ -15,7 +15,6 @@
 - **Machine Learning & AI**: Scikit-learn, PyTorch, TensorFlow, Hugging Face
 - **Data Analysis & Visualization**: Pandas, NumPy, Seaborn, Matplotlib, Tableau, Power Pivot  
 - **Version Control & Workflow**: Git, GitHub, Reproducible pipelines
-- **Cloud & Deployment**: Azure (experienced), AWS (currently learning)
 
 ## Education
 - **MSc Data Analytics**, Queen Mary University of London
